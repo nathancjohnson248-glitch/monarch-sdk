@@ -22,7 +22,8 @@ Inside guardrails it executes instantly. Outside them, the human behind the pass
 ## Install
 
 ```bash
-npm install @monarchid/sdk
+npm install nathancjohnson248-glitch/monarch-sdk
+# or once published to npm: npm install @monarchid/sdk
 ```
 
 ## Quickstart
